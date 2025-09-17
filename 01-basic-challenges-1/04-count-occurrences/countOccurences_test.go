@@ -4,7 +4,6 @@ import (
 	"testing"
 )
 
-
 // TestCountOccurrences testet die Funktion mit den spezifischen Testfällen aus dem JEST-Beispiel.
 func TestCountOccurrences(t *testing.T) {
 	// Testfall 1: "hello" und "l"
@@ -30,7 +29,7 @@ func TestCountOccurrences(t *testing.T) {
 	})
 
 	// Testfall 3: "banana" und "a"
-	t.Run("count 'a' in 'banana'", func(t *testi.T) {
+	t.Run("count 'a' in 'banana'", func(t *testing.T) {
 		input := "banana"
 		char := 'a'
 		expected := 3
